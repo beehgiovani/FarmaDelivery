@@ -146,14 +146,8 @@ O rastreamento Android deve funcionar apenas no contexto informado ao motoboy, c
 - O fluxo completo — criar, atribuir, coletar, rotear, concluir e auditar — ainda requer smoke test recorrente.
 - As versões Android e PWA precisam continuar compatíveis com os contratos da API.
 
-## Roadmap e documentação
+## Documentação técnica
 
-- [Status e próximos passos](STATUS_E_PROXIMOS_PASSOS.md)
-- [Índice da documentação](docs/README.md)
 - [Arquitetura](docs/architecture.md)
-- [Prontidão de produção](docs/production-readiness.md)
-- [Runbook de produção](docs/production-runbook.md)
-- [Checklist operacional](docs/operational-smoke-test-checklist.md)
-- [Checklist mobile](docs/mobile-smoke-test-checklist.md)
-
-Esses documentos distinguem automação aprovada de testes manuais ainda pendentes.
+- [Contratos operacionais](docs/operational-contracts.md)
+- [Nota técnica: estado e histórico de entregas](https://github.com/beehgiovani/beehgiovani/blob/main/posts/2026-12-17-entregas-estado-e-historico.md)
